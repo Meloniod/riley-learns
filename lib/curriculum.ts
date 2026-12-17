@@ -1,4 +1,4 @@
-import type { Activity, AgeBand, SkillArea } from "./types";
+import type { Activity, AgeBand, Journey, SkillArea } from "./types";
 export const ageBands:{id:AgeBand;label:string;detail:string}[]=[{id:"5-7",label:"5–7 years",detail:"Little explorers"},{id:"8-10",label:"8–10 years",detail:"Curious creators"},{id:"11-14",label:"11–14 years",detail:"Digital trailblazers"}];
 export const skillAreas:{name:SkillArea;icon:string;summary:string}[]=[{name:"Typing",icon:"⌨️",summary:"Build accuracy, confidence and keyboard fluency."},{name:"Computer basics",icon:"🖥️",summary:"Understand devices, parts, files and everyday tools."},{name:"Digital creativity",icon:"🎨",summary:"Create, organise and communicate with technology."},{name:"Online safety",icon:"🛡️",summary:"Make thoughtful choices and stay safer online."},{name:"Media literacy",icon:"🔎",summary:"Question information and spot what deserves a closer look."},{name:"AI & coding",icon:"🤖",summary:"Explore patterns, instructions, algorithms and AI."}];
 export const activities:Activity[]=[
@@ -14,6 +14,13 @@ export const activities:Activity[]=[
 {id:"fact-or-opinion",title:"Fact Finder",description:"Tell facts, opinions and guesses apart.",skill:"Media literacy",kind:"quiz",level:2,minutes:5,ages:["8-10","11-14"],badge:"Truth Tracker"},
 {id:"ai-detective",title:"AI Detective",description:"Discover what AI can do—and why to double-check.",skill:"AI & coding",kind:"quiz",level:3,minutes:6,ages:["8-10","11-14"],badge:"AI Explorer"},
 {id:"sequence-bot",title:"Robot Route",description:"Match each robot step to its instruction.",skill:"AI & coding",kind:"matching",level:2,minutes:5,ages:["5-7","8-10","11-14"],badge:"Logic Legend"}];
+export const journeys:Journey[]=[
+{id:"keyboard-confidence",title:"Keyboard Confidence",description:"Go from finding keys to typing words and full sentences. Accuracy first, then fluency.",icon:"⌨️",skills:["Typing"],activityIds:["key-safari","word-racer","sentence-studio"],minutes:12,ages:["5-7","8-10","11-14"]},
+{id:"computer-explorer",title:"Computer Explorer",description:"Discover the physical parts of a computer and the software that brings it to life.",icon:"🖥️",skills:["Computer basics","Digital creativity"],activityIds:["computer-parts","hardware-software","file-detective"],minutes:13,ages:["5-7","8-10","11-14"]},
+{id:"safe-smart-online",title:"Safe & Smart Online",description:"Practise privacy choices, stronger passphrases and spotting suspicious messages.",icon:"🛡️",skills:["Online safety"],activityIds:["safe-share","password-power","message-mystery"],minutes:15,ages:["5-7","8-10","11-14"]},
+{id:"digital-detective",title:"Digital Detective",description:"Learn to question information, separate facts from opinions and check AI answers.",icon:"🔎",skills:["Media literacy","AI & coding"],activityIds:["fact-or-opinion","ai-detective"],minutes:11,ages:["8-10","11-14"]},
+{id:"logic-lab",title:"Logic Lab",description:"Meet a robot, understand instructions and practise thinking in clear steps.",icon:"🤖",skills:["AI & coding","Computational thinking"],activityIds:["sequence-bot"],minutes:5,ages:["5-7","8-10","11-14"]}
+];
 export const questions:Record<string,{prompt:string;options:string[];answer:string;explanation:string}>={
 "hardware-software":{prompt:"Which one is hardware?",options:["A keyboard","A drawing app","A computer game"],answer:"A keyboard",explanation:"Hardware is a physical part of a computer that you can touch."},
 "file-detective":{prompt:"Why do we put files into folders?",options:["To organise and find them","To make the screen brighter","To make the computer faster"],answer:"To organise and find them",explanation:"Folders help keep related files together so they are easier to find."},
@@ -24,4 +31,4 @@ export const questions:Record<string,{prompt:string;options:string[];answer:stri
 "ai-detective":{prompt:"An AI tool gives you an answer. What is a smart next step?",options:["Check it with a trusted source","Assume it is always correct","Share it without reading"],answer:"Check it with a trusted source",explanation:"AI can make mistakes or leave out context. Think critically and verify important information."}};
 export const matchingPairs=[{id:"screen",left:"Monitor",right:"Shows pictures and text"},{id:"keys",left:"Keyboard",right:"Used to type"},{id:"mouse",left:"Mouse",right:"Moves the pointer"}];
 export const robotPairs=[{id:"step1",left:"Start",right:"Switch on the computer"},{id:"step2",left:"Next",right:"Open the learning game"},{id:"step3",left:"Finish",right:"Save your work"}];
-export function activitiesForAge(age:AgeBand):Activity[]{return activities.filter((activity)=>activity.ages.includes(age))}
+export function activitiesForAge(age:AgeBand):Activity[]{return activities.filter(a=>a.ages.includes(age))}
