@@ -13,7 +13,7 @@ export const activities:Activity[]=[
 {id:"message-mystery",title:"Message Mystery",description:"Spot warning signs in a suspicious message.",skill:"Online safety",kind:"quiz",level:3,minutes:6,ages:["11-14"],badge:"Scam Spotter"},
 {id:"fact-or-opinion",title:"Fact Finder",description:"Tell facts, opinions and guesses apart.",skill:"Media literacy",kind:"quiz",level:2,minutes:5,ages:["8-10","11-14"],badge:"Truth Tracker"},
 {id:"ai-detective",title:"AI Detective",description:"Discover what AI can do—and why to double-check.",skill:"AI & coding",kind:"quiz",level:3,minutes:6,ages:["8-10","11-14"],badge:"AI Explorer"},
-{id:"sequence-bot",title:"Robot Route",description:"Put instructions in order to guide a robot.",skill:"AI & coding",kind:"matching",level:2,minutes:5,ages:["5-7","8-10","11-14"],badge:"Logic Legend"}];
+{id:"sequence-bot",title:"Robot Route",description:"Match each robot step to its instruction.",skill:"AI & coding",kind:"matching",level:2,minutes:5,ages:["5-7","8-10","11-14"],badge:"Logic Legend"}];
 export const questions:Record<string,{prompt:string;options:string[];answer:string;explanation:string}>={
 "hardware-software":{prompt:"Which one is hardware?",options:["A keyboard","A drawing app","A computer game"],answer:"A keyboard",explanation:"Hardware is a physical part of a computer that you can touch."},
 "file-detective":{prompt:"Why do we put files into folders?",options:["To organise and find them","To make the screen brighter","To make the computer faster"],answer:"To organise and find them",explanation:"Folders help keep related files together so they are easier to find."},
