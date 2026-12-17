@@ -1,6 +1,6 @@
 # Riley Learns
 
-Riley Learns is an open-access, game-first digital literacy playground for ages **5–14**. Anyone can explore without registering. Learners can choose quick standalone games or guided journeys that connect related skills.
+Riley Learns is an open-access, game-first digital literacy playground for ages **5–14**. Anyone can explore without registering. Learners can choose quick standalone games or guided journeys that connect related skills. All in the name of learning and fun.
 
 ## Learning modes
 - **Games:** choose any available activity and play immediately.
